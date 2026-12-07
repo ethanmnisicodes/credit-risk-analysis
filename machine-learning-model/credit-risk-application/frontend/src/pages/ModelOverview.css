@@ -1,0 +1,272 @@
+/* =================================
+   MODEL OVERVIEW
+================================= */
+
+.model-overview {
+  width: 100%;
+  min-height: 100vh;
+  padding: 42px 48px;
+  background: #ffffff;
+  color: #111111;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.model-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.section-eyebrow {
+  display: block;
+  color: #888888;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.model-header h1 {
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  margin: 0;
+  color: #111111;
+}
+
+.model-description {
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 570px;
+  margin-top: 12px;
+}
+
+.model-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  border: 1px solid #e8e8e8;
+  border-radius: 30px;
+  color: #333333;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-indicator {
+  width: 7px;
+  height: 7px;
+  background: #222222;
+  border-radius: 50%;
+}
+
+/* DIVIDER */
+
+.model-divider {
+  height: 1px;
+  background: #eaeaea;
+  margin-bottom: 42px;
+}
+
+/* SECTION HEADINGS */
+
+.performance-section,
+.classification-section {
+  margin-bottom: 48px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+  margin: 0;
+}
+
+.section-caption {
+  font-size: 11px;
+  color: #888888;
+  padding-bottom: 3px;
+}
+
+/* METRIC CARDS */
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.metric-card {
+  position: relative;
+  padding: 25px 23px;
+  min-height: 145px;
+  border: 1px solid #e9e9e9;
+  border-radius: 8px;
+  background: #ffffff;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.metric-card:hover {
+  border-color: #999999;
+  transform: translateY(-3px);
+}
+
+.metric-number {
+  display: block;
+  color: #aaaaaa;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.metric-card h3 {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  margin: 0 0 8px;
+  color: #111111;
+}
+
+.metric-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333333;
+  margin: 0;
+}
+
+.metric-description {
+  font-size: 10px;
+  color: #999999;
+  margin-top: 8px;
+}
+
+/* CLASSIFICATION TABLE */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e9e9e9;
+  border-radius: 8px;
+}
+
+.classification-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.classification-table thead {
+  background: #f8f8f8;
+}
+
+.classification-table th {
+  padding: 17px 22px;
+  color: #888888;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.classification-table td {
+  padding: 19px 22px;
+  font-size: 13px;
+  color: #555555;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.classification-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.classification-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.classification-table .class-name {
+  color: #171717;
+  font-weight: 600;
+}
+
+.classification-table .average-row {
+  background: #fafafa;
+}
+
+.classification-table .average-row td {
+  font-weight: 600;
+  color: #333333;
+}
+
+/* FOOTER */
+
+.model-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #eaeaea;
+  color: #aaaaaa;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .model-overview {
+    padding: 32px 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .model-overview {
+    padding: 25px 16px;
+  }
+
+  .model-header {
+    flex-direction: column;
+  }
+
+  .model-header h1 {
+    font-size: 27px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-card {
+    min-height: 120px;
+  }
+
+  .model-footer {
+    font-size: 8px;
+  }
+}
